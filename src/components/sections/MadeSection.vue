@@ -23,8 +23,8 @@ const mailto = `mailto:info@normwarehouse.com.au?subject=${encodeURIComponent('G
           </div>
           <figure class="figure">
             <img
-              src="/hero-contact.webp"
-              alt="A member working at a workbench in the Norm workshop"
+              src="/2026-images/P1050717.webp"
+              alt="Hands fitting together a timber compartment tray at a workbench"
               loading="lazy"
             />
           </figure>

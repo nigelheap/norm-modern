@@ -2,8 +2,8 @@
   <section class="hero" aria-labelledby="hero-title">
     <img
       class="hero-photo"
-      src="/home-hero.webp"
-      alt="Members working at benches in the Norm Warehouse workshop"
+      src="/2026-images/P1050715.webp"
+      alt="A member drilling a hole in a timber piece on the drill press"
       fetchpriority="high"
       decoding="async"
     />
@@ -13,7 +13,6 @@
     </div>
     <dl class="hero-stats" aria-label="Norm at a glance">
       <div><dt>Studios</dt><dd>13</dd></div>
-      <div><dt>Workshop managers</dt><dd>2</dd></div>
       <div><dt>Access</dt><dd>24/7</dd></div>
       <div><dt>Since</dt><dd>2012</dd></div>
     </dl>

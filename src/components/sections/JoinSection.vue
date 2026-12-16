@@ -34,8 +34,8 @@ const mailto = `mailto:info@normwarehouse.com.au?subject=${subject}&body=${body}
         <div class="spaces">
           <figure class="figure">
             <img
-              src="/hero-studios.webp"
-              alt="A maker drilling at a bench in a studio"
+              src="/2026-images/P1050734.webp"
+              alt="Two members working at the welding and fabrication bench"
               loading="lazy"
             />
           </figure>

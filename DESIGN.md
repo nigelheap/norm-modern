@@ -40,7 +40,7 @@ Accent is a single token. Swap to coral `#e0716b` (current site) if coral is too
 **Components**
 - Pill button (ink, or accent on dark). Text link with ↗ arrow (already in `main.css`).
 - Sticky header: logo left, 5 anchor links, pill "Enquire" right. Mobile: full-screen menu (already exists in `App.vue`).
-- Stat strip: `13 studios · 2 workshop managers · 24/7 access · since 2012`.
+- Stat strip: `13 studios · 24/7 access · since 2012`.
 - Accordion rows (`<details>`) for membership inclusions and FAQ-style content.
 - Marquee-free tool strip: horizontal scroll-snap row of machine photos with a caption.
 
