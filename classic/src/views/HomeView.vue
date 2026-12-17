@@ -22,23 +22,6 @@ const mailto = `mailto:info@normwarehouse.com.au?subject=${subject}&body=${body}
           run organisation that is independently funded through studios and memberships.
         </p>
       </div>
-
-      <div class="photos">
-        <figure>
-          <ZoomImg
-            src="/workshop-images/DSCF0702.jpeg"
-            alt="The communal lounge and kitchen with a sofa, tables and a Norm sign"
-            loading="lazy"
-          />
-        </figure>
-        <figure>
-          <ZoomImg
-            src="/workshop-images/DSCF0691.jpeg"
-            alt="The workshop floor with a panel saw, dust extraction and workbenches"
-            loading="lazy"
-          />
-        </figure>
-      </div>
     </div>
   </section>
 
