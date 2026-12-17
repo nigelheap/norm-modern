@@ -6,7 +6,7 @@ import ZoomImg from '../components/ZoomImg.vue'
   <section id="history" class="section" aria-labelledby="history-title">
     <div class="layout">
       <div class="copy">
-        <h2 id="history-title">From a borrowed drill to a warehouse</h2>
+        <h2 id="history-title">History</h2>
 
         <article class="moment">
           <p class="when">2012</p>

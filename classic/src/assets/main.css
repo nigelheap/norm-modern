@@ -474,12 +474,12 @@ body.lightbox-open {
   color: var(--ink);
 }
 
-.photos .floorplan {
+.floorplan {
   padding: 0.75rem;
   background: #fff;
 }
 
-.photos .floorplan img {
+.floorplan img {
   aspect-ratio: auto;
   object-fit: contain;
   background: none;
@@ -573,6 +573,10 @@ body.lightbox-open {
 
 .moment + .moment {
   margin-top: 2rem;
+}
+
+.moment .when {
+  margin-bottom: 0.5rem;
 }
 
 .moment h3 {

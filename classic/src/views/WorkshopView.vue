@@ -32,6 +32,14 @@ const tools = [
           are available for assistance with using the equipment. As a registered Not-For-Profit, we
           also elect board members who oversee operations and decision-making.
         </p>
+
+        <figure class="floorplan">
+          <ZoomImg
+            src="/norm-floorplan.webp"
+            alt="Floor plan of Norm Warehouse showing the studios, lounge and workshop"
+            loading="lazy"
+          />
+        </figure>
       </div>
 
       <div class="photos">
@@ -50,13 +58,6 @@ const tools = [
             loading="lazy"
           />
           <figcaption>Back half: wood and metal machinery, power tools and hand tools.</figcaption>
-        </figure>
-        <figure class="floorplan">
-          <ZoomImg
-            src="/norm-floorplan.webp"
-            alt="Floor plan of Norm Warehouse showing the studios, lounge and workshop"
-            loading="lazy"
-          />
         </figure>
         <figure>
           <ZoomImg
