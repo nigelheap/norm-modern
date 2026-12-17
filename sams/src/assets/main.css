@@ -760,6 +760,10 @@ body.lightbox-open {
   max-width: 52rem;
 }
 
+.ack p + p {
+  margin-top: 18px;
+}
+
 /* ---------- photo wall (masonry) ---------- */
 
 .masonry {

@@ -143,10 +143,9 @@ onUnmounted(() => {
           </div>
         </div>
         <p class="footer-ack">
-          Norm Warehouse acknowledges the Wurundjeri Woi-wurrung people of the Kulin Nation as the
-          Traditional custodians of the land on which our workshop is located and on which our
-          members create. We pay respect to their Elders past, present, and emerging, as well as to
-          all First Nations’ communities who significantly contribute to the life of the area.
+          Norm Warehouse operates on the unceded lands of the Wurundjeri Woi-wurrung people of the Kulin Nation. We pay respect to their Elders, past and present, and acknowledge the deep connection of First Nations people to the land and waters where our workshop is located.
+          <br /><br />
+          Norm Warehouse also stands with First Nations people of Victoria in defending Treaty.
         </p>
         <div class="footer-base">
           <p>© 2026 Norm Warehouse · Coburg North, VIC</p>
