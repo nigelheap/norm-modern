@@ -272,7 +272,6 @@ h3 {
   top: 0;
   z-index: 20;
   background: var(--paper);
-  border-bottom: 1px solid var(--rule);
 }
 
 .primary-nav ul {
@@ -280,6 +279,7 @@ h3 {
   flex-wrap: wrap;
   gap: 0 1.75rem;
   padding: 0.9rem 0;
+  border-bottom: 1px solid var(--rule);
 }
 
 .primary-nav li {

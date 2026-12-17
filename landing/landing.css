@@ -120,10 +120,6 @@ h2 {
   line-height: 1.2;
 }
 
-.option p {
-  color: var(--muted);
-}
-
 .go {
   margin-top: auto;
   padding-top: 0.5rem;
