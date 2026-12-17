@@ -15,7 +15,7 @@ Status: **built.** Section 2 describes the current look (v3). Sections 1, 3 and 
 
 Overhaul based on a reference screenshot of the old Norm site: cream page, wide colour banner photo, heavy condensed title, italic serif tagline, plain blue underlined links, long readable text with a column of photos down the right.
 
-**Palette:** `--paper #f5f2ea`, `--ink #222220`, `--link #2a4d9b`, `--muted #5f5c54`, `--rule #d9d5c8`. Coral `--accent #e0716b` is used for the buttons, the active-nav underline, link hover underline and text selection.
+**Palette:** `--paper #f5f2ea`, `--ink #222220`, `--link #2a4d9b`, `--muted #5f5c54`, `--rule #d9d5c8`. Grey `--accent #8f8c85` is used for the buttons, the active-nav underline, link hover underline and text selection.
 
 **Type:** Anton (headings, uppercase), Libre Baskerville italic (tagline, dates, disciplines), Lato 400/700 (body, 17px/1.95). Self-hosted in `src/assets/fonts/`.
 
@@ -27,7 +27,7 @@ Overhaul based on a reference screenshot of the old Norm site: cream page, wide 
 - Prices are two ruled rows with the figure in Anton on the right.
 - Photos in colour, no filters, sharp corners.
 
-**Components:** `.btn` (coral, 2px ink border, square) for the email calls to action. Footer is three small columns under a 2px rule.
+**Components:** `.btn` (grey, 2px ink border, square) for the email calls to action. Footer is three small columns under a 2px rule.
 
 ## 3. Page structure (single page, anchor nav)
 

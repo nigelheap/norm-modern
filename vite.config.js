@@ -7,7 +7,7 @@ import vueDevTools from 'vite-plugin-vue-devtools'
 // The site is a landing page plus three complete designs, each its own Vite
 // entry so their CSS and routers never mix. See README.md.
 const here = (path) => fileURLToPath(new URL(path, import.meta.url))
-const designs = ['editorial', 'mono', 'classic']
+const designs = ['editorial', 'mono', 'classic', 'sams']
 
 // Dev only: each design is a Vue Router app with real URLs (history mode), so a
 // refresh on /classic/workshop must serve that design's index.html.

@@ -1,6 +1,6 @@
 import { mkdir, writeFile } from 'node:fs/promises'
 
-const worker = `const DESIGNS = ['editorial', 'mono', 'classic']
+const worker = `const DESIGNS = ['editorial', 'mono', 'classic', 'sams']
 
 // Unknown HTML routes fall back to the index.html of the design they belong
 // to, or to the landing page.

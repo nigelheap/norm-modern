@@ -4,7 +4,7 @@
 // route is picked up on the next build.
 import { copyFile, mkdir, readFile } from 'node:fs/promises'
 
-const designs = ['editorial', 'mono', 'classic']
+const designs = ['editorial', 'mono', 'classic', 'sams']
 const dist = new URL('../dist/', import.meta.url)
 
 let copies = 0
