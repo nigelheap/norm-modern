@@ -1,6 +1,6 @@
 # Norm Warehouse — redesign: design and plan
 
-Status: **proposal, nothing built yet.** Approve or amend, then build.
+Status: **built.** Section 2 describes the current look (v3). Sections 1, 3 and 4 are from the original plan.
 
 ## 1. What we take from each reference
 
@@ -11,40 +11,23 @@ Status: **proposal, nothing built yet.** Approve or amend, then build.
 
 **Result:** a one-page, light editorial site with a dark "people" chapter and one coral accent band. Warehouse / signage feel, not startup feel.
 
-## 2. Design language
+## 2. Design language (v3: classic blog reference)
 
-**Palette** (one accent only)
+Overhaul based on a reference screenshot of the old Norm site: cream page, wide colour banner photo, heavy condensed title, italic serif tagline, plain blue underlined links, long readable text with a column of photos down the right.
 
-| Token | Value | Use |
-| --- | --- | --- |
-| `--ink` | `#121211` | text, dark sections |
-| `--paper` | `#f4f2ec` | page background (warm, matches the timber photos) |
-| `--paper-2` | `#e7e4da` | cards, alt rows |
-| `--accent` | `#e0716b` | accent band, CTA pill, highlights (coral, as on the previous site) |
-| `--line` | `rgba(18,18,17,.22)` | hairlines |
+**Palette:** `--paper #f5f2ea`, `--ink #222220`, `--link #2a4d9b`, `--muted #5f5c54`, `--rule #d9d5c8`. Coral `--accent #e0716b` is used for the buttons, the active-nav underline, link hover underline and text selection.
 
-Accent is a single token. Swap to coral `#e0716b` (current site) if coral is too much.
-
-**Type**
-- Display and body: a neo-grotesk (Inter Tight / "Archivo" variable, self-hosted). Weights 400 and 600 only.
-- Display: tight tracking (-0.03em), line-height 0.95, sizes `clamp(3rem, 9vw, 9rem)` for H1, `clamp(2rem, 4vw, 3.5rem)` for H2.
-- Body 18px/1.55, max 62ch. Labels 13px uppercase, +0.06em tracking.
-- Prices, dimensions, counts in tabular numerals.
+**Type:** Anton (headings, uppercase), Libre Baskerville italic (tagline, dates, disciplines), Lato 400/700 (body, 17px/1.95). Self-hosted in `src/assets/fonts/`.
 
 **Layout**
-- 12-col grid, gutter `clamp(1.25rem, 4vw, 4.5rem)`.
-- Editorial row: cols 1–3 = label (`01 — Join`), cols 4–12 = content. Collapses to stacked below 800px.
-- Hairline between every row. No cards with shadows, no rounded corners except the pill buttons.
-- Photos: full-bleed or edge-to-edge in the grid, sharp corners, slight warm grade preserved (they already look good).
+- One page per menu item (`/`, `/workshop`, `/history`, `/members`, `/get-something-made`), views in `src/views/`. Join content sits on the home page (`/#join`); `/join` redirects there. Every image is a `ZoomImg` that opens a modal (`LightboxModal`, native `<dialog>`) with prev/next, Esc and backdrop close.
+- Single 73rem `.wrap`. Colour banner photo, then title, tagline and a small facts line, then a 2px rule, then the nav (sticky on desktop, plain wrapping links on mobile).
+- Each section is a `.layout`: text column on the left, a 20rem column of stacked photos on the right. Stacks below 860px.
+- "In the workshop" is a full-width 4-column photo grid. Members are a 3-column grid with text-link filters.
+- Prices are two ruled rows with the figure in Anton on the right.
+- Photos in colour, no filters, sharp corners.
 
-**Components**
-- Pill button (ink, or accent on dark). Text link with ↗ arrow (already in `main.css`).
-- Sticky header: logo left, 5 anchor links, pill "Enquire" right. Mobile: full-screen menu (already exists in `App.vue`).
-- Stat strip: `13 studios · 24/7 access · since 2012`.
-- Accordion rows (`<details>`) for membership inclusions and FAQ-style content.
-- Marquee-free tool strip: horizontal scroll-snap row of machine photos with a caption.
-
-**Motion:** fade/rise on scroll (IntersectionObserver), 300ms ease-out; hover = image scale 1.03; everything off under `prefers-reduced-motion`.
+**Components:** `.btn` (coral, 2px ink border, square) for the email calls to action. Footer is three small columns under a 2px rule.
 
 ## 3. Page structure (single page, anchor nav)
 
