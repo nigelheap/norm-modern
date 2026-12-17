@@ -65,3 +65,5 @@ When the client picks a design, remove these:
 ## Adding a route to a design
 
 Add it to that design's `src/router/index.js` as usual. The build picks up `path: '/something'` entries automatically for the fallback copies.
+
+bump
