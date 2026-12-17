@@ -1,4 +1,5 @@
 <script setup>
+import PreviewBar from '@shared/PreviewBar.vue'
 import { onMounted, onUnmounted, ref, watch } from 'vue'
 import { useRoute } from 'vue-router'
 import { siFacebook, siInstagram } from 'simple-icons'
@@ -161,5 +162,6 @@ onUnmounted(() => {
       </p>
       <p class="footer-tagline">Non-profit · Volunteer run · Melbourne made</p>
     </footer>
+    <PreviewBar />
   </div>
 </template>

@@ -1,6 +1,13 @@
 import { mkdir, writeFile } from 'node:fs/promises'
 
-const worker = `const INDEX_PATH = '/index.html'
+const worker = `const DESIGNS = ['editorial', 'mono', 'classic']
+
+// Unknown HTML routes fall back to the index.html of the design they belong
+// to, or to the landing page.
+function indexFor(pathname) {
+  const design = DESIGNS.find((name) => pathname === '/' + name || pathname.startsWith('/' + name + '/'))
+  return design ? '/' + design + '/index.html' : '/index.html'
+}
 
 export default {
   async fetch(request, env) {
@@ -19,7 +26,7 @@ export default {
       return response
     }
 
-    const indexUrl = new URL(INDEX_PATH, request.url)
+    const indexUrl = new URL(indexFor(new URL(request.url).pathname), request.url)
     return env.ASSETS.fetch(new Request(indexUrl, request))
   },
 }

@@ -5,9 +5,9 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "vite build && node scripts/variant-fallbacks.mjs",
     "postbuild": "node scripts/build-worker.mjs",
-    "build:static": "vite build",
+    "build:static": "vite build && node scripts/variant-fallbacks.mjs",
     "preview": "vite preview"
   },
   "dependencies": {
