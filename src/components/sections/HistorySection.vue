@@ -1,10 +1,11 @@
 <template>
-  <section id="history" class="section" aria-labelledby="history-title">
+  <section id="history" class="section wrap" aria-labelledby="history-title">
     <div class="row reveal">
-      <div class="row-label"><p class="label">03 — History</p></div>
-      <div class="row-body">
+      <div class="row-label">
+        <p class="label">03 / History</p>
         <h2 id="history-title" class="display">From a borrowed drill to a warehouse.</h2>
       </div>
+      <div class="row-body"></div>
     </div>
 
     <div class="row reveal">

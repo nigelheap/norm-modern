@@ -1,6 +1,6 @@
 # Norm Warehouse — redesign: design and plan
 
-Status: **proposal, nothing built yet.** Approve or amend, then build.
+Status: **built.** Section 2 describes the current look (v2). Sections 1, 3 and 4 are from the original plan.
 
 ## 1. What we take from each reference
 
@@ -11,40 +11,40 @@ Status: **proposal, nothing built yet.** Approve or amend, then build.
 
 **Result:** a one-page, light editorial site with a dark "people" chapter and one coral accent band. Warehouse / signage feel, not startup feel.
 
-## 2. Design language
+## 2. Design language (v2: Olive & Stone reference)
 
-**Palette** (one accent only)
+Overhaul based on a reference screenshot (Olive & Stone "Contact & Visit"): quiet, monospace, hairline-ruled, desaturated photography. Replaces the first editorial grotesk look.
+
+**Palette**
 
 | Token | Value | Use |
 | --- | --- | --- |
-| `--ink` | `#121211` | text, dark sections |
-| `--paper` | `#f4f2ec` | page background (warm, matches the timber photos) |
-| `--paper-2` | `#e7e4da` | cards, alt rows |
-| `--accent` | `#e0716b` | accent band, CTA pill, highlights (coral, as on the previous site) |
-| `--line` | `rgba(18,18,17,.22)` | hairlines |
+| `--ink` | `#2a2a26` | text, buttons |
+| `--paper` | `#edece7` | page background |
+| `--paper-2` | `#e2e1da` | image placeholders |
+| `--accent` | `#e0716b` | coral, used sparingly: selection, focus ring, hover on buttons, link hover underline, active filter underline |
+| `--muted` | `#6b6963` | eyebrows, captions, secondary copy |
+| `--line` | `rgba(42,42,38,.26)` | hairlines |
 
-Accent is a single token. Swap to coral `#e0716b` (current site) if coral is too much.
+No full-bleed colour bands. One surface, hairlines carry the structure.
 
 **Type**
-- Display and body: a neo-grotesk (Inter Tight / "Archivo" variable, self-hosted). Weights 400 and 600 only.
-- Display: tight tracking (-0.03em), line-height 0.95, sizes `clamp(3rem, 9vw, 9rem)` for H1, `clamp(2rem, 4vw, 3.5rem)` for H2.
-- Body 18px/1.55, max 62ch. Labels 13px uppercase, +0.06em tracking.
-- Prices, dimensions, counts in tabular numerals.
+- JetBrains Mono variable (self-hosted, `src/assets/fonts/jetbrains-mono-var.woff2`), weight 400 only.
+- H1 `clamp(2rem, 5.2vw, 2.9rem)`, H2 `clamp(1.75rem, 3.4vw, 2.25rem)`, tracking -0.04em. Headings end with a full stop.
+- Body 15px/1.65. Eyebrows 11px uppercase +0.06em, muted, formatted `01 / About`.
 
 **Layout**
-- 12-col grid, gutter `clamp(1.25rem, 4vw, 4.5rem)`.
-- Editorial row: cols 1–3 = label (`01 — Join`), cols 4–12 = content. Collapses to stacked below 800px.
-- Hairline between every row. No cards with shadows, no rounded corners except the pill buttons.
-- Photos: full-bleed or edge-to-edge in the grid, sharp corners, slight warm grade preserved (they already look good).
+- Single centred `.wrap` (76.5rem max). Header, hero, rows, footer all sit in it.
+- Row: hairline on top, 5fr / 7fr grid. Left = eyebrow, heading, short text. Right = media or content. Stacks below 860px.
+- Hours-table pattern (`.table`, `.facts`, `.rate`): label left, value right, hairline per row. Used for hero stats, prices, inclusions.
+- Photos always greyscale (`filter: grayscale(1)`), colour on hover for machines and members. Floor plan left as is. Sharp corners.
 
 **Components**
-- Pill button (ink, or accent on dark). Text link with ↗ arrow (already in `main.css`).
-- Sticky header: logo left, 5 anchor links, pill "Enquire" right. Mobile: full-screen menu (already exists in `App.vue`).
-- Stat strip: `13 studios · 24/7 access · since 2012`.
-- Accordion rows (`<details>`) for membership inclusions and FAQ-style content.
-- Marquee-free tool strip: horizontal scroll-snap row of machine photos with a caption.
+- Square dark button with small ↗ (`.btn`), hover coral. Underlined text link with detached ↗ (`.link`).
+- Header: small black NORM mark left, text links and `Enquire` button right. Mobile: full-height paper menu with hairline rows.
+- Member filters are plain text buttons, active one underlined in coral.
 
-**Motion:** fade/rise on scroll (IntersectionObserver), 300ms ease-out; hover = image scale 1.03; everything off under `prefers-reduced-motion`.
+**Motion:** small fade/rise on scroll, off under `prefers-reduced-motion`.
 
 ## 3. Page structure (single page, anchor nav)
 

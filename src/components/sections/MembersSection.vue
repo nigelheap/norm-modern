@@ -17,20 +17,20 @@ const visible = computed(() =>
 </script>
 
 <template>
-  <section id="members" class="section on-dark" aria-labelledby="members-title">
+  <section id="members" class="section wrap" aria-labelledby="members-title">
     <div class="row reveal">
-      <div class="row-label"><p class="label">04 — Our members</p></div>
-      <div class="row-body">
+      <div class="row-label">
+        <p class="label">04 / Our members</p>
         <h2 id="members-title" class="display">The people who make Norm.</h2>
-        <p class="lead" style="margin-top: 1.5rem; max-width: 30ch">
-          Makers, artists and designers who share the workshop and the studios.
-        </p>
+      </div>
+      <div class="row-body prose">
+        <p class="lead">Makers, artists and designers who share the workshop and the studios.</p>
       </div>
     </div>
 
-    <div class="row reveal">
-      <div class="row-label"><p class="label">Directory</p></div>
-      <div class="row-body">
+    <div class="row row-full reveal">
+      <p class="label">Directory</p>
+      <div>
         <div class="members-head">
           <div class="filters" role="group" aria-label="Filter members by discipline">
             <button

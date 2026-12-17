@@ -12,7 +12,7 @@ const tools = [
 </script>
 
 <template>
-  <section class="toolstrip" aria-labelledby="tools-title">
+  <section class="wrap toolstrip" aria-labelledby="tools-title">
     <div class="toolstrip-head">
       <h2 id="tools-title" class="label">In the workshop</h2>
       <p class="label" aria-hidden="true">Scroll →</p>
