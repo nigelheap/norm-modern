@@ -1,4 +1,6 @@
 <script setup>
+import { ref, watch } from 'vue'
+import { useRoute } from 'vue-router'
 import PreviewBar from '@shared/PreviewBar.vue'
 import LightboxModal from './components/LightboxModal.vue'
 
@@ -11,6 +13,19 @@ const links = [
   { to: '/get-something-made', label: 'Get something made' },
   { to: '/photo-wall', label: 'Photo wall' },
 ]
+
+// Below 800px the links collapse behind a Menu button.
+const menuOpen = ref(false)
+const toggle = ref(null)
+const route = useRoute()
+
+watch(() => route.fullPath, () => (menuOpen.value = false))
+
+function onEscape() {
+  if (!menuOpen.value) return
+  menuOpen.value = false
+  toggle.value.focus()
+}
 </script>
 
 <template>
@@ -24,8 +39,28 @@ const links = [
         </RouterLink>
       </header>
 
-      <nav class="primary-nav" aria-label="Primary navigation">
-        <RouterLink v-for="link in links" :key="link.to" :to="link.to">{{ link.label }}</RouterLink>
+      <nav class="primary-nav" aria-label="Primary navigation" @keydown.esc="onEscape">
+        <button
+          ref="toggle"
+          type="button"
+          class="menu-toggle"
+          :aria-expanded="menuOpen"
+          aria-controls="primary-menu"
+          @click="menuOpen = !menuOpen"
+        >
+          {{ menuOpen ? 'Close' : 'Menu' }}
+          <span class="menu-icon" aria-hidden="true"></span>
+        </button>
+        <div id="primary-menu" class="menu-links" :class="{ open: menuOpen }">
+          <RouterLink
+            v-for="link in links"
+            :key="link.to"
+            :to="link.to"
+            @click="menuOpen = false"
+          >
+            {{ link.label }}
+          </RouterLink>
+        </div>
       </nav>
 
       <main id="main">

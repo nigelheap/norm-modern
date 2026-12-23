@@ -93,6 +93,15 @@ main {
   border-top: 6px solid var(--ink);
 }
 
+.menu-toggle {
+  display: none;
+}
+
+.menu-links {
+  display: flex;
+  flex-direction: column;
+}
+
 .primary-nav a {
   padding: 14px 10px;
   border-bottom: 2px solid var(--ink);
@@ -536,15 +545,73 @@ body.lightbox-open {
 
   .primary-nav {
     position: static;
-    flex-direction: row;
-    flex-wrap: wrap;
     margin-bottom: 32px;
   }
 
-  .primary-nav a {
-    padding: 10px 12px;
-    border-bottom: 0;
-    border-right: 2px solid var(--ink);
+  .menu-toggle {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 48px;
+    padding: 14px 10px;
+    border: 0;
+    border-bottom: 2px solid var(--ink);
+    background: none;
+    color: var(--ink);
+    font: 400 15px/1.2 'Archivo Black', Archivo, sans-serif;
+    text-transform: uppercase;
+    cursor: pointer;
+  }
+
+  /* three bars, crossing into an X when open */
+  .menu-icon,
+  .menu-icon::before,
+  .menu-icon::after {
+    display: block;
+    width: 24px;
+    height: 3px;
+    background: var(--ink);
+  }
+
+  .menu-icon {
+    position: relative;
+  }
+
+  .menu-icon::before,
+  .menu-icon::after {
+    content: '';
+    position: absolute;
+    left: 0;
+  }
+
+  .menu-icon::before {
+    top: -8px;
+  }
+
+  .menu-icon::after {
+    top: 8px;
+  }
+
+  [aria-expanded='true'] .menu-icon {
+    background: transparent;
+  }
+
+  [aria-expanded='true'] .menu-icon::before {
+    top: 0;
+    transform: rotate(45deg);
+  }
+
+  [aria-expanded='true'] .menu-icon::after {
+    top: 0;
+    transform: rotate(-45deg);
+  }
+
+  .menu-links {
+    display: none;
+  }
+
+  .menu-links.open {
+    display: flex;
   }
 
   .tag {
