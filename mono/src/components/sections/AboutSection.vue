@@ -56,7 +56,7 @@
         <figure class="figure floorplan">
           <img
             src="/norm-floorplan.webp"
-            alt="Floor plan of Norm Warehouse showing the studios, lounge and workshop"
+            alt="Floor plan of Norm Warehouse showing the workshop, 13 studios, kitchen and communal space"
             loading="lazy"
           />
         </figure>
