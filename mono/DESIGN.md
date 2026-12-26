@@ -13,7 +13,7 @@ Status: **built.** Section 2 describes the current look (v2). Sections 1, 3 and 
 
 ## 2. Design language (v2: Olive & Stone reference)
 
-Overhaul based on a reference screenshot (Olive & Stone "Contact & Visit"): quiet, monospace, hairline-ruled, desaturated photography. Replaces the first editorial grotesk look.
+Overhaul based on a reference screenshot (Olive & Stone "Contact & Visit"): quiet, monospace, hairline-ruled, full colour photography. Replaces the first editorial grotesk look.
 
 **Palette**
 
@@ -37,7 +37,7 @@ No full-bleed colour bands. One surface, hairlines carry the structure.
 - Single centred `.wrap` (76.5rem max). Header, hero, rows, footer all sit in it.
 - Row: hairline on top, 5fr / 7fr grid. Left = eyebrow, heading, short text. Right = media or content. Stacks below 860px.
 - Hours-table pattern (`.table`, `.facts`, `.rate`): label left, value right, hairline per row. Used for hero stats, prices, inclusions.
-- Photos always greyscale (`filter: grayscale(1)`), colour on hover for machines and members. Floor plan left as is. Sharp corners.
+- Photos in full colour, no filters. Sharp corners.
 
 **Components**
 - Square dark button with small ↗ (`.btn`), hover coral. Underlined text link with detached ↗ (`.link`).

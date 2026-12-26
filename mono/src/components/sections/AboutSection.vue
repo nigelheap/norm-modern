@@ -1,9 +1,8 @@
 <template>
-  <section id="about" class="section wrap" aria-labelledby="about-title">
+  <section id="about" class="section wrap" aria-label="About">
     <div class="row reveal">
       <div class="row-label">
         <p class="label">01 / About</p>
-        <h2 id="about-title" class="display">Industrial machinery within reach.</h2>
       </div>
       <div class="row-body prose">
         <p class="lead">

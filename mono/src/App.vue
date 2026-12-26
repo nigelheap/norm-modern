@@ -66,7 +66,7 @@ onUnmounted(() => {
     <header class="site-header" :class="{ 'menu-active': menuOpen }">
       <div class="wrap header-inner">
         <RouterLink class="brand" :to="{ path: '/', hash: '' }" aria-label="NORM home" @click="closeMenu">
-          <img class="keep-color" src="/norm-logo.png" alt="NORM" width="1200" height="685" />
+          <img src="/norm-logo.png" alt="NORM" width="1200" height="685" />
         </RouterLink>
 
         <nav class="desktop-nav" aria-label="Primary navigation">
@@ -118,7 +118,7 @@ onUnmounted(() => {
       <div class="wrap">
         <div class="row">
           <RouterLink class="footer-logo row-label" :to="{ path: '/', hash: '' }" aria-label="NORM home">
-            <img class="keep-color" src="/norm-logo.png" alt="NORM" width="1200" height="685" loading="lazy" />
+            <img src="/norm-logo.png" alt="NORM" width="1200" height="685" loading="lazy" />
           </RouterLink>
           <div class="footer-contact row-body">
             <div>

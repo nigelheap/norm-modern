@@ -375,11 +375,6 @@ a:hover.arrow::after {
 
 /* ---------- photos ---------- */
 
-main img:not(.keep-color) {
-  filter: grayscale(1) contrast(0.96);
-  transition: filter 0.4s ease, transform 0.4s ease;
-}
-
 .figure img,
 .tool img,
 .member .still img {
@@ -418,7 +413,6 @@ main img:not(.keep-color) {
   max-height: 32rem;
   aspect-ratio: auto;
   object-fit: contain;
-  filter: none;
   background: none;
 }
 
@@ -602,11 +596,6 @@ main img:not(.keep-color) {
 
 .tool .frame {
   overflow: hidden;
-}
-
-.tool:hover img:not(.keep-color),
-.member:hover .still img:not(.keep-color) {
-  filter: none;
 }
 
 /* ---------- join ---------- */

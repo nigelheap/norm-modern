@@ -1,10 +1,9 @@
 <template>
-  <section id="about" class="section" aria-labelledby="about-title">
+  <section id="about" class="section" aria-label="About">
     <div class="row reveal">
       <div class="row-label"><p class="label">01 — About</p></div>
       <div class="row-body">
-        <h2 id="about-title" class="display">Industrial machinery within reach.</h2>
-        <div class="prose" style="margin-top: 2rem">
+        <div class="prose">
           <p class="lead">
             Norm Warehouse makes access to industrial machinery and equipment possible for emerging
             and entry level makers, designers and artists.
