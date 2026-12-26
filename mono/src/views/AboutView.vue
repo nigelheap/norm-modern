@@ -1,8 +1,15 @@
+<script setup>
+import ToolStrip from '../components/sections/ToolStrip.vue'
+import { useReveal } from '../composables/useReveal'
+
+useReveal()
+</script>
+
 <template>
-  <section id="about" class="section wrap" aria-label="About">
+  <section class="section wrap" aria-label="About">
     <div class="row reveal">
       <div class="row-label">
-        <p class="label">01 / About</p>
+        <h1 class="label">About</h1>
       </div>
       <div class="row-body prose">
         <p class="lead">
@@ -85,4 +92,6 @@
       </div>
     </div>
   </section>
+
+  <ToolStrip />
 </template>

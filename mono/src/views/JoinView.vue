@@ -1,17 +1,21 @@
 <script setup>
+import { useReveal } from '../composables/useReveal'
+
 const subject = encodeURIComponent('Norm enquiry')
 const body = encodeURIComponent(
   'Tell us a bit about yourself and what you want to do at Norm:\n\n',
 )
 const mailto = `mailto:info@normwarehouse.com.au?subject=${subject}&body=${body}`
+
+useReveal()
 </script>
 
 <template>
-  <section id="join" class="section wrap" aria-labelledby="join-title">
+  <section class="section wrap" aria-labelledby="join-title">
     <div class="row reveal">
       <div class="row-label">
-        <p class="label">02 / Join</p>
-        <h2 id="join-title" class="display">Join the community.</h2>
+        <p class="label">Join</p>
+        <h1 id="join-title" class="display">Join the community.</h1>
       </div>
       <div class="row-body prose">
         <p class="lead">

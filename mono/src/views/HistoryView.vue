@@ -1,9 +1,15 @@
+<script setup>
+import { useReveal } from '../composables/useReveal'
+
+useReveal()
+</script>
+
 <template>
-  <section id="history" class="section wrap" aria-labelledby="history-title">
+  <section class="section wrap" aria-labelledby="history-title">
     <div class="row reveal">
       <div class="row-label">
-        <p class="label">03 / History</p>
-        <h2 id="history-title" class="display">From a borrowed drill to a warehouse.</h2>
+        <p class="label">History</p>
+        <h1 id="history-title" class="display">From a borrowed drill to a warehouse.</h1>
       </div>
       <div class="row-body"></div>
     </div>

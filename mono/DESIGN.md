@@ -31,7 +31,7 @@ No full-bleed colour bands. One surface, hairlines carry the structure.
 **Type**
 - JetBrains Mono variable (self-hosted, `src/assets/fonts/jetbrains-mono-var.woff2`), weight 400 only.
 - H1 `clamp(2rem, 5.2vw, 2.9rem)`, H2 `clamp(1.75rem, 3.4vw, 2.25rem)`, tracking -0.04em. Headings end with a full stop.
-- Body 15px/1.65. Eyebrows 11px uppercase +0.06em, muted, formatted `01 / About`.
+- Body 15px/1.65. Eyebrows 11px uppercase +0.06em, muted, plain section name (`About`).
 
 **Layout**
 - Single centred `.wrap` (76.5rem max). Header, hero, rows, footer all sit in it.
@@ -46,9 +46,11 @@ No full-bleed colour bands. One surface, hairlines carry the structure.
 
 **Motion:** small fade/rise on scroll, off under `prefers-reduced-motion`.
 
-## 3. Page structure (single page, anchor nav)
+## 3. Page structure (one page per nav item)
 
-Nav: **About · Join · History · Members · Get something made** + pill **Enquire** (mailto).
+Nav: **About · Join · History · Members · Get something made** + **Enquire** (mailto). Routes: `/about`, `/join`, `/history`, `/members`, `/get-something-made`, under `/mono/`. Home is the hero only; the tool strip closes the About page. Each page has one `h1`; the current nav link is underlined.
+
+The table below is the original single-page plan, kept for the content map.
 
 | # | Section | Surface | Layout | Content |
 | --- | --- | --- | --- | --- |

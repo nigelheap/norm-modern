@@ -8,15 +8,14 @@ const INSTAGRAM = 'https://www.instagram.com/normworkshop'
 const FACEBOOK = 'https://www.facebook.com/meetnorm'
 
 const links = [
-  { id: 'about', label: 'About' },
-  { id: 'join', label: 'Join' },
-  { id: 'history', label: 'History' },
-  { id: 'members', label: 'Members' },
-  { id: 'made', label: 'Get something made' },
+  { to: '/about', label: 'About' },
+  { to: '/join', label: 'Join' },
+  { to: '/history', label: 'History' },
+  { to: '/members', label: 'Members' },
+  { to: '/get-something-made', label: 'Get something made' },
 ]
 
 const menuOpen = ref(false)
-const active = ref('')
 const route = useRoute()
 
 const closeMenu = () => {
@@ -33,28 +32,9 @@ watch(menuOpen, (isOpen) => {
 
 watch(() => route.fullPath, closeMenu)
 
-let frame = 0
-const updateActive = () => {
-  frame = 0
-  let current = ''
-  for (const { id } of links) {
-    const el = document.getElementById(id)
-    if (el && el.getBoundingClientRect().top <= 140) current = id
-  }
-  active.value = current
-}
-const onScroll = () => {
-  if (!frame) frame = requestAnimationFrame(updateActive)
-}
-
-onMounted(() => {
-  window.addEventListener('keydown', handleEscape)
-  window.addEventListener('scroll', onScroll, { passive: true })
-  updateActive()
-})
+onMounted(() => window.addEventListener('keydown', handleEscape))
 onUnmounted(() => {
   window.removeEventListener('keydown', handleEscape)
-  window.removeEventListener('scroll', onScroll)
   document.body.classList.remove('menu-is-open')
 })
 </script>
@@ -65,16 +45,15 @@ onUnmounted(() => {
 
     <header class="site-header" :class="{ 'menu-active': menuOpen }">
       <div class="wrap header-inner">
-        <RouterLink class="brand" :to="{ path: '/', hash: '' }" aria-label="NORM home" @click="closeMenu">
+        <RouterLink class="brand" to="/" aria-label="NORM home" @click="closeMenu">
           <img src="/norm-logo.png" alt="NORM" width="1200" height="685" />
         </RouterLink>
 
         <nav class="desktop-nav" aria-label="Primary navigation">
           <RouterLink
             v-for="link in links"
-            :key="link.id"
-            :to="{ path: '/', hash: '#' + link.id }"
-            :class="{ 'is-active': active === link.id }"
+            :key="link.to"
+            :to="link.to"
           >{{ link.label }}</RouterLink>
           <a class="btn btn-sm" :href="`mailto:${EMAIL}`">Enquire <span class="arrow" aria-hidden="true"></span></a>
         </nav>
@@ -97,8 +76,8 @@ onUnmounted(() => {
       <nav v-if="menuOpen" id="mobile-menu" class="mobile-nav" aria-label="Mobile navigation">
         <RouterLink
           v-for="link in links"
-          :key="link.id"
-          :to="{ path: '/', hash: '#' + link.id }"
+          :key="link.to"
+          :to="link.to"
           @click="closeMenu"
         >{{ link.label }}</RouterLink>
         <a class="btn" :href="`mailto:${EMAIL}`">Enquire <span class="arrow" aria-hidden="true"></span></a>
@@ -117,7 +96,7 @@ onUnmounted(() => {
     <footer id="contact" class="site-footer">
       <div class="wrap">
         <div class="row">
-          <RouterLink class="footer-logo row-label" :to="{ path: '/', hash: '' }" aria-label="NORM home">
+          <RouterLink class="footer-logo row-label" to="/" aria-label="NORM home">
             <img src="/norm-logo.png" alt="NORM" width="1200" height="685" loading="lazy" />
           </RouterLink>
           <div class="footer-contact row-body">

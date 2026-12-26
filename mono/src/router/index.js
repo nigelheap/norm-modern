@@ -8,20 +8,45 @@ const router = createRouter({
   history: createWebHistory('/mono/'),
   scrollBehavior(to, from, saved) {
     if (saved) return saved
-    if (to.hash) return { el: to.hash, top: 72, behavior: 'smooth' }
+    if (to.hash) return { el: to.hash, top: 72 }
     return { top: 0 }
   },
   routes: [
     { path: '/', name: 'home', component: () => import('../views/HomeView.vue') },
+    {
+      path: '/about',
+      name: 'about',
+      component: () => import('../views/AboutView.vue'),
+      meta: { title: 'About' },
+    },
+    {
+      path: '/join',
+      name: 'join',
+      component: () => import('../views/JoinView.vue'),
+      meta: { title: 'Join' },
+    },
+    {
+      path: '/history',
+      name: 'history',
+      component: () => import('../views/HistoryView.vue'),
+      meta: { title: 'History' },
+    },
+    {
+      path: '/members',
+      name: 'members',
+      component: () => import('../views/MembersView.vue'),
+      meta: { title: 'Our members' },
+    },
+    {
+      path: '/get-something-made',
+      name: 'made',
+      component: () => import('../views/MadeView.vue'),
+      meta: { title: 'Get something made' },
+    },
 
-    // Old multi-page routes now point at sections of the single page.
-    { path: '/about', redirect: { path: '/', hash: '#about' } },
-    { path: '/workshop', redirect: { path: '/', hash: '#about' } },
-    { path: '/studios', redirect: { path: '/', hash: '#join' } },
-    { path: '/join', redirect: { path: '/', hash: '#join' } },
-    { path: '/history', redirect: { path: '/', hash: '#history' } },
-    { path: '/members', redirect: { path: '/', hash: '#members' } },
-    { path: '/get-something-made', redirect: { path: '/', hash: '#made' } },
+    // Older addresses.
+    { path: '/workshop', redirect: '/about' },
+    { path: '/studios', redirect: '/join' },
     { path: '/contact', redirect: { path: '/', hash: '#contact' } },
     { path: '/donate', redirect: '/' },
     { path: '/get-involved', redirect: '/' },
@@ -29,8 +54,8 @@ const router = createRouter({
   ],
 })
 
-router.afterEach(() => {
-  document.title = TITLE
+router.afterEach((to) => {
+  document.title = to.meta.title ? `${to.meta.title} — Norm Warehouse` : TITLE
   const description = document.querySelector('meta[name="description"]')
   if (description) description.setAttribute('content', DESCRIPTION)
 })

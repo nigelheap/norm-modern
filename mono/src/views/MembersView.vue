@@ -1,6 +1,7 @@
 <script setup>
 import { computed, ref } from 'vue'
 import { members } from '@shared/members.js'
+import { useReveal } from '../composables/useReveal'
 
 const filter = ref('All')
 
@@ -14,14 +15,16 @@ const visible = computed(() =>
     ? members
     : members.filter((member) => member.disciplines.includes(filter.value)),
 )
+
+useReveal()
 </script>
 
 <template>
-  <section id="members" class="section wrap" aria-labelledby="members-title">
+  <section class="section wrap" aria-labelledby="members-title">
     <div class="row reveal">
       <div class="row-label">
-        <p class="label">04 / Our members</p>
-        <h2 id="members-title" class="display">The people who make Norm.</h2>
+        <p class="label">Our members</p>
+        <h1 id="members-title" class="display">The people who make Norm.</h1>
       </div>
       <div class="row-body prose">
         <p class="lead">Makers, artists and designers who share the workshop and the studios.</p>

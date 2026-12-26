@@ -1,13 +1,17 @@
 <script setup>
+import { useReveal } from '../composables/useReveal'
+
 const mailto = `mailto:info@normwarehouse.com.au?subject=${encodeURIComponent('Get something made')}&body=${encodeURIComponent('Tell us what you need made:\n\n')}`
+
+useReveal()
 </script>
 
 <template>
-  <section id="made" class="section wrap" aria-labelledby="made-title">
+  <section class="section wrap" aria-labelledby="made-title">
     <div class="row reveal">
       <div class="row-label">
-        <p class="label">05 / Commissions</p>
-        <h2 id="made-title" class="display">Get something made.</h2>
+        <p class="label">Commissions</p>
+        <h1 id="made-title" class="display">Get something made.</h1>
         <div class="prose">
           <p class="lead">Need something made?</p>
           <p>

@@ -6,7 +6,7 @@ Vue and Vite site for NORM community workshop and studios. This branch holds **s
 | --- | --- | --- | --- |
 | `/` | Landing page listing the options | static HTML | new |
 | `/editorial/` | Editorial: grotesk type, coral band, full-bleed hero | one page | `main` |
-| `/mono/` | Mono: monospace, hairlines, greyscale photos | one page | `alt` |
+| `/mono/` | Mono: monospace, hairlines, colour photos | a page per menu item | `alt` |
 | `/classic/` | Classic: blog look, a page per menu item, image viewer | several pages | `feature/some-90s-shit` |
 | `/sams/` | Sam's: built from a client screenshot, one long home page plus a photo wall | several pages | new |
 | `/bold/` | Sam's V2: rebuilt from a member's Canva design, blue and black, stacked side navigation | several pages | new |

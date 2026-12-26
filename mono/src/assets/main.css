@@ -116,7 +116,8 @@ h1.display {
   font-size: clamp(2rem, 5.2vw, 2.9rem);
 }
 
-h2.display {
+h2.display,
+.section h1.display {
   font-size: clamp(1.75rem, 3.4vw, 2.25rem);
 }
 
@@ -262,7 +263,7 @@ a:hover.arrow::after {
 }
 
 .desktop-nav a:hover,
-.desktop-nav a.is-active {
+.desktop-nav a.router-link-active:not(.btn) {
   text-decoration-color: currentColor;
 }
 
@@ -326,6 +327,13 @@ a:hover.arrow::after {
   border-bottom: 1px solid var(--line);
   font-size: 1.25rem;
   letter-spacing: -0.03em;
+}
+
+.mobile-nav > a.router-link-active:not(.btn):not(.mobile-email) {
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.4em;
 }
 
 .mobile-nav .btn {
@@ -441,7 +449,6 @@ a:hover.arrow::after {
   row-gap: 2rem;
   align-items: start;
   padding: 2.5rem 0 3.5rem;
-  border-bottom: 1px solid var(--line);
 }
 
 .hero-text .label {
@@ -502,7 +509,8 @@ a:hover.arrow::after {
   border-top: 1px solid var(--line);
 }
 
-.hero + .section > .row:first-child {
+/* the header already draws a rule above the first row of a page */
+.section > .row:first-child {
   border-top: 0;
 }
 

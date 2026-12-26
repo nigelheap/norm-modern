@@ -22,7 +22,6 @@ const mailto = `mailto:info@normwarehouse.com.au?subject=${encodeURIComponent('N
         <a class="link" :href="mailto">Make an enquiry <span class="arrow" aria-hidden="true"></span></a>
         <dl class="facts" aria-label="Norm at a glance">
           <div><dt>Studios</dt><dd>13</dd></div>
-          <div><dt>Access</dt><dd>24/7</dd></div>
           <div><dt>Since</dt><dd>2012</dd></div>
         </dl>
       </div>
