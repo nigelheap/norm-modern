@@ -1,7 +1,9 @@
 <template>
   <section class="studios">
     <div class="fe">
-      <h1 class="studios-title">Studios / Memberships</h1>
+      <div class="studios-title">
+        <h1>Studios / Memberships</h1>
+      </div>
       <div class="studios-text">
         <p>
           Norm is a co-operative run organisation where current tenants and members have an active
@@ -41,7 +43,4 @@
       </div>
     </div>
   </section>
-
-  <!-- Empty grey band, as on the Squarespace page. -->
-  <section class="studios-band" aria-hidden="true"></section>
 </template>

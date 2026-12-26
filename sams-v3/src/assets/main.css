@@ -150,21 +150,24 @@ h1 {
 /* ---------- home ---------- */
 
 .home {
-  padding: 116px 0 36px;
+  padding: 116px 0 72px;
 }
 
-/* 15 rows: on the original the logo block reaches one row below the photo. */
-.home .fe {
-  grid-template-rows: repeat(15, minmax(2vw, auto));
-}
-
+/* One shared row, so the blue box and the photo are always the same height. */
 .home-ack {
-  grid-area: 1 / 1 / 13 / 11;
+  grid-area: 1 / 1 / 2 / 11;
   padding: 29px;
+  container-type: inline-size;
+}
+
+/* "Acknowledgement" is about 7.4 times as wide as the font size, so cap the
+   size by the box width to keep the word on one line inside it. */
+.home-ack h1 {
+  font-size: min(calc(2.16vmax + 1rem), 13cqi);
 }
 
 .home-photo {
-  grid-area: 1 / 11 / 15 / 25;
+  grid-area: 1 / 11 / 2 / 25;
 }
 
 /* The logo cutout sits over the bottom right of the photo. */
@@ -180,12 +183,22 @@ h1 {
   object-fit: cover;
 }
 
+/* Anchored to the bottom so it stays put when the photo stretches. The file
+   has a transparent margin, which the negative margin lets hang below. */
 .stack .cutout {
   position: absolute;
-  top: 51.1%;
+  bottom: 0;
+  margin-bottom: -5.6%;
   left: 30.8%;
   width: 68%;
   max-width: none;
+}
+
+@media (min-width: 768px) {
+  .stack,
+  .stack .photo {
+    height: 100%;
+  }
 }
 
 /* ---------- about ---------- */
@@ -247,6 +260,13 @@ h1 {
 
 .studios-title {
   grid-area: 1 / 1 / 5 / 9;
+  container-type: inline-size;
+}
+
+/* "Memberships" is about 5.4 times as wide as the font size: keep it inside
+   the column. */
+.studios-title h1 {
+  font-size: min(calc(3.6vmax + 1rem), 18cqi);
 }
 
 .studios-text {
@@ -260,11 +280,6 @@ h1 {
 
 .studios-text li + li {
   margin-top: 8px;
-}
-
-.studios-band {
-  min-height: 66vh;
-  background: var(--grey);
 }
 
 /* ---------- footer ---------- */
@@ -368,6 +383,10 @@ h1 {
   .home,
   .about-intro {
     padding: 82px 0 0;
+  }
+
+  .home-photo {
+    order: -1;
   }
 
   .home-ack {
