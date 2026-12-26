@@ -1,6 +1,6 @@
 # NORM website: design options
 
-Vue and Vite site for NORM community workshop and studios. This branch holds **six complete designs** plus a landing page, so a client can compare them from one link.
+Vue and Vite site for NORM community workshop and studios. This branch holds **seven complete designs** plus a landing page, so a client can compare them from one link.
 
 | URL | Design | Shape | Source branch it came from |
 | --- | --- | --- | --- |
@@ -11,12 +11,13 @@ Vue and Vite site for NORM community workshop and studios. This branch holds **s
 | `/sams/` | Sam's: built from a client screenshot, one long home page plus a photo wall | several pages | new |
 | `/bold/` | Bold: rebuilt from a member's Canva design, blue and black, stacked side navigation | several pages | new |
 | `/sams-v2/` | Sam's V2: copy of Bold, to be changed separately | several pages | new |
+| `/sams-v3/` | Sam's V3: rebuilt from a member's Squarespace design | several pages | new |
 
 ## Layout
 
 ```
 index.html, landing/        landing page (plain HTML + CSS)
-editorial/ mono/ classic/ sams/ bold/ sams-v2/   one folder per design: index.html, src/, DESIGN.md
+editorial/ mono/ classic/ sams/ bold/ sams-v2/ sams-v3/   one folder per design: index.html, src/, DESIGN.md
 shared/                     members.js (member directory) and PreviewBar.vue
 public/                     images, logo, floor plan: shared by every design
 public/previews/            thumbnails shown on the landing page
@@ -32,7 +33,7 @@ npm install
 npm run dev
 ```
 
-Open `http://localhost:5173/` for the landing page, or go straight to `/editorial/`, `/mono/`, `/classic/`, `/sams/`, `/bold/` or `/sams-v2/`.
+Open `http://localhost:5173/` for the landing page, or go straight to `/editorial/`, `/mono/`, `/classic/`, `/sams/`, `/bold/`, `/sams-v2/` or `/sams-v3/`.
 
 ## Build and hosting
 
