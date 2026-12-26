@@ -284,7 +284,16 @@ h1 {
 
 /* ---------- footer ---------- */
 
+/* On pages shorter than the window the footer's grey runs to the bottom. */
+#app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
 .site-footer {
+  flex: 1 0 auto;
   padding: 72px 0 146px;
   background: var(--grey);
 }
